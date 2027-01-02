@@ -1,42 +1,42 @@
 {
- "updated_at": "2027-01-02T12:57:11.458650+00:00",
+ "updated_at": "2027-01-02T18:51:47.742821+00:00",
  "geo_method": "geoip-mmdb",
  "real_test": false,
  "sources_ok": 50,
  "sources": {
   "github_ok": 19,
-  "github_links": 51438,
+  "github_links": 50874,
   "telegram_ok": 31,
-  "telegram_links": 3289
+  "telegram_links": 3212
  },
- "links_parsed": 31818,
+ "links_parsed": 31643,
  "candidates": {
-  "JP": 593,
-  "KR": 234,
-  "DE": 2493,
-  "NL": 1667,
-  "US": 6784,
-  "FI": 402
+  "JP": 611,
+  "KR": 232,
+  "DE": 2481,
+  "NL": 1660,
+  "US": 6793,
+  "FI": 410
  },
- "tested": 735,
+ "tested": 717,
  "iran_tested": 0,
  "iran_ok": 0,
  "passed": 0,
  "servers": {
   "JP": 100,
-  "KR": 76,
+  "KR": 73,
   "DE": 80,
-  "NL": 80,
+  "NL": 76,
   "US": 80,
   "FI": 80
  },
  "protocols": {
-  "vless": 413,
-  "trojan": 43,
-  "vmess": 29,
+  "vless": 417,
+  "trojan": 38,
+  "vmess": 24,
   "ss": 4,
-  "hysteria2": 3,
+  "hysteria2": 2,
   "hy2": 4
  },
- "runtime_sec": 89
+ "runtime_sec": 82
 }
